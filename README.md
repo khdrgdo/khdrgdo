@@ -10,7 +10,7 @@ I build practical web and desktop apps, with a focus on education and everyday b
 
 ## ◇ Tech stack
 
-`TypeScript` · `Python` · `SQLite` · `Git`
+<p><img src="assets/pixel-stack-typescript.png" alt="TypeScript" width="107" height="29"> <img src="assets/pixel-stack-python.png" alt="Python" width="78" height="29"> <img src="assets/pixel-stack-sqlite.png" alt="SQLite" width="78" height="29"> <img src="assets/pixel-stack-git.png" alt="Git" width="56" height="29"></p>
 
 ## ▣ Featured projects
 
